@@ -4,7 +4,7 @@ export default function Contact() {
   return (
     <div className="container d-flex justify-content-center align-items-center vh-100">
   <div className="w-50">
-    <h1 className="text-center mb-4">Contactez-nous</h1>
+    <h1 className="text-center mb-4">Contact us</h1>
     <form>
       <div className="mb-3">
         <input type="text" className="form-control" placeholder="Nom" />
@@ -19,7 +19,7 @@ export default function Contact() {
         <input type="text" className="form-control" placeholder="Message" />
       </div>
       <button type="button" className="btn w-100">
-        Envoyer
+        Send
       </button>
     </form>
   </div>

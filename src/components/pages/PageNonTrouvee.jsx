@@ -1,7 +1,7 @@
 import React from 'react'
 
-export default function PageNonTrouvee() {
+export default function PageNotFound() {
   return (
-    <div>PageNonTrouvee</div>
+    <div>PageNotFound</div>
   )
 }

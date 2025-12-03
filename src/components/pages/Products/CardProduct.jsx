@@ -1,12 +1,12 @@
 import React from "react";
-import "./CardProduit.css"
+import "./CardProduct.css"
 import { useNavigate } from "react-router";
 
-const CardProduit = ({ CardTitle, CardText, imgSrc, prix, id }) => {
+const CardProduct = ({ CardTitle, CardText, imgSrc, Price, id }) => {
   const navigate = useNavigate()
 
   const handleBtnClick = (id) => {
-    navigate(`/Produits/${id}`) ;
+    navigate(`/Product/${id}`) ;
   }
 
   return (
@@ -15,18 +15,18 @@ const CardProduit = ({ CardTitle, CardText, imgSrc, prix, id }) => {
         <img
           src={imgSrc}
           className="card-img-top"
-          alt={CardTitle || "Produit"}
+          alt={CardTitle || "Product"}
         />
         <div className="card-body d-flex flex-column justify-content-between">
           <div>
             <h5 className="card-title">{CardTitle}</h5>
             <p className="card-text text-muted">{CardText}</p>
-            <p className="fw-bold text-danger mt-2">{prix}dh</p>
+            <p className="fw-bold text-danger mt-2">{Price}EUR</p>
           </div>
           <button type="button" className="btn btn-dark mt-3" onClick={() => {
             handleBtnClick(id)
           }}>
-            Voir Détails
+            See Details
           </button>
         </div>
       </div>
@@ -34,4 +34,4 @@ const CardProduit = ({ CardTitle, CardText, imgSrc, prix, id }) => {
   );
 };
 
-export default CardProduit;
+export default CardProduct;

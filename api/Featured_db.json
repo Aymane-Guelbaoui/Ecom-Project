@@ -1,32 +1,60 @@
 {
   "Featured": [
-    {
-      "id": 1,
-      "name": "Dolce & Gabbana Light Blue",
-      "description": "Un parfum frais et lumineux aux senteurs de citron, de pomme verte et de cedre.",
-      "img": "/images/parfum.webp",
-      "prix": 95.99
-    },
-    {
-      "id": 2,
-      "name": "Dolce & Gabbana Light Blue",
-      "description": "Un parfum frais et lumineux aux senteurs de citron, de pomme verte et de cedre.",
-      "img": "/images/parfum.webp",
-      "prix": 95.99
-    },
-    {
-      "id": 3,
-      "name": "Dolce & Gabbana Light Blue",
-      "description": "Un parfum frais et lumineux aux senteurs de citron, de pomme verte et de cedre.",
-      "img": "/images/parfum.webp",
-      "prix": 95.99
-    },
-    {
-      "id": 4,
-      "name": "Maison Francis Kurkdjian Baccarat Rouge 540",
-      "description": "Une fragrance emblématique aux notes de jasmin, de safran et d’ambre gris.",
-      "img": "/images/parfum.webp",
-      "prix": 310.00
-    }
-  ]
+  {
+    "id": 1,
+    "name": "Knitted Tipped Cardigans Navy Blue/Ecru",
+    "description": "A soft knitted cardigan featuring tipped detailing in navy blue and ecru. Designed for comfort and a stylish layered look.",
+    "img": "images/Clothing-1.webp",
+    "price": 49.99
+  },
+  {
+    "id": 2,
+    "name": "Cosy Zip Through Hooded",
+    "description": "A warm, cosy zip-through hoodie perfect for chilly days. Includes a soft interior and a comfortable hood for everyday wear.",
+    "img": "images/Clothing-2.webp",
+    "price": 39.99
+  },
+  {
+    "id": 3,
+    "name": "Knitted Tipped Cardigans Navy Blue/Ecru",
+    "description": "A soft knitted cardigan featuring tipped detailing in navy blue and ecru. Designed for comfort and a stylish layered look.",
+    "img": "images/Clothing-1.webp",
+    "price": 49.99
+  },
+  {
+    "id": 4,
+    "name": "Cosy Zip Through Hooded",
+    "description": "A warm, cosy zip-through hoodie perfect for chilly days. Includes a soft interior and a comfortable hood for everyday wear.",
+    "img": "images/Clothing-2.webp",
+    "price": 39.99
+  },
+  {
+    "id": 5,
+    "name": "Knitted Tipped Cardigans Navy Blue/Ecru",
+    "description": "A soft knitted cardigan featuring tipped detailing in navy blue and ecru. Designed for comfort and a stylish layered look.",
+    "img": "images/Clothing-1.webp",
+    "price": 49.99
+  },
+  {
+    "id": 6,
+    "name": "Cosy Zip Through Hooded",
+    "description": "A warm, cosy zip-through hoodie perfect for chilly days. Includes a soft interior and a comfortable hood for everyday wear.",
+    "img": "images/Clothing-2.webp",
+    "price": 39.99
+  },
+  {
+    "id": 7,
+    "name": "Knitted Tipped Cardigans Navy Blue/Ecru",
+    "description": "A soft knitted cardigan featuring tipped detailing in navy blue and ecru. Designed for comfort and a stylish layered look.",
+    "img": "images/Clothing-1.webp",
+    "price": 49.99
+  },
+  {
+    "id": 8,
+    "name": "Cosy Zip Through Hooded",
+    "description": "A warm, cosy zip-through hoodie perfect for chilly days. Includes a soft interior and a comfortable hood for everyday wear.",
+    "img": "images/Clothing-2.webp",
+    "price": 39.99
+  }
+ ]
 }

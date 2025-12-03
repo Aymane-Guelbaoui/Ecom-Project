@@ -11,7 +11,7 @@ export default function Hero() {
         <h1>On all products</h1>
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
 
-        <Link to="/produits" className="btn btn-lg ">
+        <Link to="/products" className="btn btn-lg ">
           Shop Now
         </Link>
       </div>

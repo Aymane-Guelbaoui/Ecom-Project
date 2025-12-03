@@ -11,7 +11,7 @@ export default function Featured() {
         fetch("http://localhost:3000/Featured")
           .then((res) => res.json())
           .then((data) => setFeatured(data))
-          .catch((err) => console.error("Erreur de chargement :", err));
+          .catch((err) => console.error("Loading error...", err));
       }, []);
 
 
