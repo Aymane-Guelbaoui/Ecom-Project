@@ -15,7 +15,7 @@ export default function Products() {
 
   return (
     <div className="container">
-      <h2 className="text-center mb-4">Our Products</h2>
+      <h2 className="text-center mb-4 mt-5">Our Products</h2>
       <div className="row ">
         {products.length > 0 ? (
           products.map((product) => (
